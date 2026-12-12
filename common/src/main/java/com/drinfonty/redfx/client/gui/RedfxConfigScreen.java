@@ -338,7 +338,7 @@ public class RedfxConfigScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor extractor, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor extractor) {
         // Draw background
         this.extractTransparentBackground(extractor);
         
@@ -346,7 +346,7 @@ public class RedfxConfigScreen extends Screen {
         extractor.centeredText(this.font, this.title, this.width / 2, 20, 0xFFFFFF);
         
         // Draw widgets (calls super to render buttons and slider)
-        super.extractRenderState(extractor, mouseX, mouseY, partialTick);
+        super.extractRenderState(extractor);
     }
 
     @Override

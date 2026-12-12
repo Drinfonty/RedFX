@@ -294,7 +294,7 @@ public class ColorPickerScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor extractor, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor extractor) {
         this.extractTransparentBackground(extractor);
 
         int modalWidth = 280;
@@ -343,7 +343,7 @@ public class ColorPickerScreen extends Screen {
         // Presets header
         extractor.text(this.font, "Quick Presets:", leftX, startY + 118, 0xFFDDDDDD, false);
 
-        super.extractRenderState(extractor, mouseX, mouseY, partialTick);
+        super.extractRenderState(extractor);
     }
 
     private void drawCenteredNoShadow(GuiGraphicsExtractor extractor, String text, int centerX, int y, int color) {
