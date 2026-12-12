@@ -23,6 +23,8 @@ The project maintains different branches to target different major Minecraft and
 
 | Branch Name | Built Against | Supported Minecraft | NeoForge | Java |
 | :--- | :--- | :--- | :--- | :--- |
+| **`mc-26.4`** | **`26.4`** | `26.4` | `26.4.0.21-beta` | 25 |
+| **`mc-26.3`** | **`26.3`** | `26.3` | `26.3.0.26-beta` | 25 |
 | **`mc-26.2`** | **`26.2`** | `26.2` | `26.2.0.81` | 25 |
 | **`mc-26.1`** | **`26.1.2`** | `26.1` – `26.1.2` | `26.1.2.94` | 25 |
 | **`mc-1.21.11`** | **`1.21.11`** | `1.21.11` only | `21.11.45` | 21 |
