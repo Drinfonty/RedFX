@@ -7,6 +7,7 @@ import sys
 import time
 
 ALL_BRANCHES = [
+    "mc-26.4",
     "mc-26.3",
     "mc-26.2",
     "mc-26.1",
